@@ -25,18 +25,6 @@ const CONFIG = {
       p: "",
     },
     {
-      n: "Pestañas",
-      slug: "pestanas",
-      items: ["Diseños de mirada que realzan tus ojos con resultados naturales, definidos y personalizados."],
-      p: "",
-    },
-    {
-      n: "Cejas",
-      slug: "cejas",
-      items: ["Diseño y perfilado para armonizar tus facciones y destacar la expresión de tu rostro."],
-      p: "",
-    },
-    {
       n: "Manos",
       slug: "manos",
       items: ["Manicura, esmaltado y cuidado de cutículas para mantener tus manos prolijas y elegantes."],

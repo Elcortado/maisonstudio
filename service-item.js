@@ -1,5 +1,5 @@
-const SERVICE_LABELS={facial:"Facial",pestanas:"Pestañas",cejas:"Cejas",manos:"Manos",pies:"Pies",depilacion:"Depilación"};
-const SERVICE_PAGES={facial:"facial.html",pestanas:"pestanas.html",cejas:"cejas.html",manos:"manos.html",pies:"pies.html",depilacion:"depilacion.html"};
+const SERVICE_LABELS={facial:"Facial",manos:"Manos",pies:"Pies",depilacion:"Depilación"};
+const SERVICE_PAGES={facial:"facial.html",manos:"manos.html",pies:"pies.html",depilacion:"depilacion.html"};
 const slugItem=value=>String(value).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const escapeHtml=value=>String(value).replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#039;"}[char]));
 const service=document.body.dataset.service;

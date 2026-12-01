@@ -12,7 +12,7 @@ const demo=firebaseConfig.apiKey.startsWith("TU_");
 let db,F,fbReady=null;
 
 $("#waFlot").href="https://wa.me/"+CONFIG.whatsapp;
-const SERVICE_IMAGES={facial:"assets/limpiezaBasica.jpg",pestanas:"assets/extensioPestañaClasica.jpeg",cejas:"assets/depilacionCejas.jpg",manos:"assets/manicura.jpeg",pies:"assets/pedicuraPie.png",depilacion:"assets/depilacionMenton.jpg"};
+const SERVICE_IMAGES={facial:"assets/limpiezaBasica.jpg",manos:"assets/manicura.jpeg",pies:"assets/pedicuraPie.png",depilacion:"assets/depilacionMenton.jpg"};
 const slugServicio=s=>s.slug||String(s.n).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-");
 const renderServices=()=>$("#cats").innerHTML=SERVICIOS.map((s,i)=>{const description=(s.items||[]).filter(Boolean).join(" "),slug=slugServicio(s),image=s.imagen||SERVICE_IMAGES[slug]||"assets/logo.png";return`<article class="card service-card"><div class="service-card__image"><img src="${image}" alt="${s.n}: servicio de Maison Studio" loading="lazy"></div><span class="service-card__number">${String(i+1).padStart(2,"0")}</span><h3>${s.n}</h3><p class="service-card__description">${description}</p><a class="btn service-card__link" href="${slug}.html">Ver servicio <span aria-hidden="true">↗</span></a></article>`}).join("");
 renderServices();
@@ -44,10 +44,8 @@ const TRABAJOS=[
  {src:"assets/trabajo-02.jpg",alt:"Trabajo de pedicura"},
  {src:"assets/manicuraGel.jpeg",alt:"Trabajo de uñas con Gel Rubber"},
  {src:"assets/limpiezaProfunda.jpg",alt:"Trabajo de uñas acrílicas"},
- {src:"assets/extensioPestañaClasica.jpeg",alt:"Diseño de Nail Art"},
  {src:"assets/depilacionPiernaEntera.jpg",alt:"Diseño de uñas nude y elegante"},
  {src:"assets/trabajo-07.jpeg",alt:"Diseño minimalista de Nail Art"},
- {src:"assets/liftingpestañas.jpeg",alt:"Uñas acrílicas con acabado sofisticado"}
 ];
 const renderWorks=()=>$("#workTrack").innerHTML=TRABAJOS.map(work=>`<figure class="work-card"><div class="work-card__media"><img src="${work.src}" alt="${work.alt}" loading="lazy" onerror="this.remove();this.parentElement.classList.add('is-missing')"><span class="work-card__placeholder">Carga una imagen vertical</span></div></figure>`).join("");
 renderWorks();

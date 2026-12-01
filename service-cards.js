@@ -3,20 +3,6 @@ const SERVICE_WORKS={
   {name:"Limpieza facial básica",description:"Resultados inmediatos para una piel más radiante desde la primera sesión. Incluye evaluación, limpieza, mascarilla de carbón, tratamiento calmante, sérum e hidratación.",meta:"30,00 € · 1 h",image:"assets/limpiezaBasica.jpg"},
   {name:"Limpieza facial profunda",description:"Tratamiento completo con exfoliación, extracción de comedones y mascarilla adaptada a tu tipo de piel, además de sérum e hidratación.",meta:"45,00 € · 1 h 20 min",image:"assets/limpiezaProfunda.jpg"}
  ],
- pestanas:[
-  {name:"Extensión de pestañas - Clásicas",description:"Aplicación de una extensión sobre cada pestaña natural para conseguir un resultado elegante, natural y definido, aportando longitud y un ligero extra de volumen.",meta:"40,00 € · 2 h 50 min",image:"assets/extensioPestañaClasica.jpeg"},
-  {name:"Extensión de pestañas - Efecto rímel",description:"Aplicación de una espiga de 2 a 4 extensiones sobre cada pestaña natural, creando un efecto agrupado, definido e intenso, similar al acabado de la máscara de pestañas.",meta:"45,00 € · 2 h 50 min",image:"assets/extensionPestañaRimel.jpeg"},
-  {name:"Extensión de pestañas - Volumen hawaiano",description:"Aplicación de una extensión en forma de Y sobre cada pestaña natural para conseguir mayor densidad y un acabado ligero, con textura y definición.",meta:"48,00 € · 2 h 30 min",image:"assets/expansioefectohawaiano.jpeg"},
-  {name:"Extensión de pestañas - Volumen",description:"Aplicación de espigas de 2 a 7 extensiones sobre cada pestaña natural para conseguir mayor densidad, volumen e intensidad, adaptando el resultado al diseño deseado.",meta:"50,00 € · 2 h 30 min",image:"assets/extensioPestañasVolumen.jpeg"},
-  {name:"Extensión de pestañas - Híbridas",description:"Combinación de la técnica clásica y la técnica de volumen para lograr un equilibrio entre naturalidad, textura y densidad.",meta:"45,00 € · 2 h 30 min",image:"assets/extensiónpestañasHibridas.jpeg"},
-  {name:"Lifting de pestañas",description:"Tratamiento que eleva, curva y estira las pestañas naturales desde la raíz para conseguir una mirada más abierta y definida. Su duración estimada es de 6 a 8 semanas.",meta:"35,00 € · 1 h",image:"assets/liftingpestañas.jpeg"},
-  {name:"Retiro de extensiones de pestañas",description:"Retiro cuidadoso de extensiones. Realizadas en Maison Studio: 10,00 €. Realizadas en otro centro: 14,00 €.",meta:"10 min · 10,00 € Maison Studio / 14,00 € otro centro",image:"assets/retiropestañas.jpg"},
-  {name:"Mantenimiento de extensión de pestañas",description:"Servicio disponible únicamente para extensiones realizadas en Maison Studio que conserven al menos el 50 % de las extensiones iniciales. Precio base: 30,00 €. Variantes: clásicas 35,00 €, efecto rímel 35,00 €, híbridas 40,00 €, volumen 38,00 € y volumen hawaiano (consultar precio).",meta:"Desde 30,00 € · 1 h 30 min",image:"assets/mantenimientopestañas.png"}
- ],
- cejas:[
-  {name:"Pigmentación de cejas",description:"Tratamiento que aporta color y definición a las cejas, realzando su forma natural. Incluye diseño y depilación para conseguir un resultado armonioso y personalizado.",meta:"25,00 € · 1 h",image:"https://d375139ucebi94.cloudfront.net/region2/es/180259/service_photos/572d522431eb4459a06e97cc05759b11.jpeg"},
-  {name:"Laminado de cejas",description:"Tratamiento que alisa y fija el pelo de las cejas, aportando un aspecto más poblado, ordenado y definido. Incluye diseño y depilación.",meta:"35,00 € · 1 h",image:"https://d375139ucebi94.cloudfront.net/region2/es/180259/service_photos/b56f6ad632c043de872f18c471a8cf2d.jpeg"}
- ],
  manos:[
   {name:"Esmaltado tradicional de manos",description:"Esmaltado clásico para mantener tus manos prolijas. La manicura no está incluida.",meta:"7,00 € · 30 min",image:"assets/esmaltadoTradicional.jpg"},
   {name:"Solo manicura",description:"Cuidado y forma de uñas y cutículas. El esmaltado no está incluido.",meta:"9,00 € · 30 min",image:"assets/manicura.jpeg"},
@@ -58,7 +44,7 @@ function renderServiceWorks(){
  if(!root)return;
  const service=document.body.dataset.service,works=SERVICE_WORKS[service]||[];
  if(!works.length){
-  root.innerHTML='<article class="service-work-empty"><p class="eyebrow">Próximamente</p><h3>Consulta por pestañas</h3><p>Actualmente Booksy no muestra servicios publicados en esta categoría. Escríbenos y te contamos las opciones disponibles.</p><a class="btn" href="https://wa.me/'+CONFIG.whatsapp+'?text='+encodeURIComponent('Hola Maison Studio! Quiero consultar por el servicio de pestañas.')+'" target="_blank" rel="noopener">Consultar por WhatsApp</a></article>';
+  root.innerHTML='<article class="service-work-empty"><p class="eyebrow">Próximamente</p><h3>Consulta por el servicio</h3><p>Actualmente no hay servicios publicados en esta categoría. Escríbenos y te contamos las opciones disponibles.</p><a class="btn" href="https://wa.me/'+CONFIG.whatsapp+'?text='+encodeURIComponent('Hola Maison Studio! Quiero consultar por un servicio.')+'" target="_blank" rel="noopener">Consultar por WhatsApp</a></article>';
   return;
  }
  root.innerHTML=works.map(work=>{
