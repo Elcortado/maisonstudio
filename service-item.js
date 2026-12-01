@@ -37,7 +37,7 @@ const item = (SERVICE_WORKS[service] || []).find(
 const label = SERVICE_LABELS[service] || "Servicio";
 const categoryPage = SERVICE_PAGES[service] || "index.html#servicios";
 const whatsapp =
-  (typeof CONFIG !== "undefined" && CONFIG.whatsapp) || "543625181576";
+  (typeof CONFIG !== "undefined" && CONFIG.whatsapp) || "34645973258";
 if (item) {
   const message = encodeURIComponent(
     "Hola Maison Studio! Quiero reservar el servicio: " +
@@ -85,13 +85,13 @@ if (item) {
 }
 document.body.insertAdjacentHTML(
   "afterbegin",
-  '<nav><div class="wrap nav__wrap"><a class="brand" href="index.html#inicio" aria-label="Maison Studio, volver al inicio"><img src="assets/logo.png" alt="Maison Studio"></a><button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú"><span></span><span></span><span></span></button><div class="nav__links" id="mainNav"><a href="index.html#servicios">Tratamientos</a><a href="index.html#galeria">Galería</a><a href="index.html#resenas">Reseñas</a><a href="index.html#contacto">Contacto</a><a class="btn w" href="' +
+  '<nav><div class="wrap nav__wrap"><a class="logo" href="index.html#inicio" aria-label="Maison Studio, volver al inicio">maison.<small>BEAUTY STUDIO</small></a><button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú"><span></span><span></span><span></span></button><div class="nav__links" id="mainNav"><a href="index.html#servicios">Tratamientos</a><a href="index.html#galeria">Galería</a><a href="index.html#resenas">Reseñas</a><a href="index.html#contacto">Contacto</a><a class="btn w" href="' +
     categoryPage +
     '">Volver al servicio</a></div></div></nav>',
 );
 document.body.insertAdjacentHTML(
   "beforeend",
-  '<footer id="contacto"><div class="foot"><div><a class="logo" href="index.html#inicio">maison.<small>BEAUTY STUDIO</small></a><p>Tu momento. Tu belleza. Tu espacio.</p></div><div><strong>Explora</strong><a href="index.html#servicios">Tratamientos</a><a href="index.html#galeria">Galería</a><a href="index.html#resenas">Reseñas</a><a href="index.html#reservas">Solicitar cita</a></div><div><strong>Información</strong><a href="index.html#contacto">Contacto</a><a href="index.html#contacto">Privacidad de la demo</a><a href="index.html#contacto">Información legal pendiente</a></div></div><hr style="border:0;border-top:1px solid #79695e;margin:30px 0 15px"><small>© 2026 Maison Studio · Prototipo web</small></footer><a class="wa" id="waFlot" href="https://wa.me/' +
+  '<footer id="contacto"><div class="foot"><div><a class="logo" href="index.html#inicio">maison.<small>BEAUTY STUDIO</small></a><p>Tu momento. Tu belleza. Tu espacio.</p></div><div><strong>Explora</strong><a href="index.html#servicios">Tratamientos</a><a href="index.html#galeria">Galería</a><a href="index.html#resenas">Reseñas</a><a href="index.html#reservas">Solicitar cita</a></div><div><strong>Información</strong><a href="index.html#contacto">Contacto</a></div></div><hr style="border:0;border-top:1px solid #79695e;margin:30px 0 15px"><small>© 2026 Maison Studio · Desarrollado por <a class="footer-credit-link" href="https://tecnovachaco.vercel.app/tecnova-web.html" target="_blank" rel="noopener">Tecnova Web</a></small></footer><a class="wa" id="waFlot" href="https://wa.me/' +
     whatsapp +
     '" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp"><span>WhatsApp</span></a>',
 );

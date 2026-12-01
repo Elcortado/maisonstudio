@@ -323,6 +323,9 @@ section{padding:85px 6%;max-width:1500px;margin:auto}
 .booking-inner>form .notice{margin-top:18px}
 .booking-inner>form button{margin-top:4px}
 #result{padding:18px;background:#f0e4d8;margin-top:18px}
+#result .btn{margin-right:10px}
+#result .copy-request{background:transparent;color:var(--accent);border:1px solid var(--accent);margin-top:10px}
+#result .copy-request:hover{background:var(--cream);color:var(--ink)}
 .book{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
 .booking .panel{background:var(--paper);padding:30px}
 .booking .panel h3{font-size:1.5rem;color:var(--accent);margin-bottom:12px}
@@ -366,6 +369,8 @@ footer a{display:block;margin:5px 0}
 footer .logo{display:inline-block;color:#f7eee6}
 footer small{color:#e4d3c8}
 footer hr{border:0;border-top:1px solid #79695e;margin:30px 0 15px}
+.footer-credit-link{display:inline;margin:0;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.footer-credit-link:hover{color:#fff}
 .wa{position:fixed;right:16px;bottom:16px;z-index:50;display:inline-flex;align-items:center;gap:8px;background:#20c968;color:#fff;text-decoration:none;font-weight:500;padding:12px 18px;border-radius:999px;box-shadow:0 10px 26px rgba(19,139,75,.34)}
 
 /* Misma identidad para las páginas de categoría y de detalle */
@@ -442,3 +447,17 @@ body>nav:not(.site-header) .nav-toggle{display:none}
 @media(max-width:700px){.grid,.review-grid,.service-work-grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.gallery .tile{height:210px}.book,.fields{grid-template-columns:1fr}.panel{padding:24px}.foot{grid-template-columns:1fr}.strip{font-size:.65rem}}
 @media(max-width:500px){h1{font-size:3.8rem}.gallery{grid-template-columns:1fr 1fr}.wa{right:12px;bottom:12px;padding:11px 15px}.site-header .logo{font-size:1.9rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.service-work-card{transition:none}.wa::before{animation:none;display:none}}
+
+/* Retoque común de navegación para portada, categorías y tratamientos */
+.site-header,body>nav:not(.site-header){background:rgba(250,247,242,.94);border-bottom:1px solid rgba(216,201,189,.9);box-shadow:0 8px 24px rgba(57,45,40,.08);backdrop-filter:blur(12px)}
+.site-header nav a,.site-header nav a:visited,body>nav:not(.site-header) .nav__links>a:not(.btn){position:relative;padding:6px 0;color:var(--ink);font-size:.78rem;letter-spacing:.06em;text-decoration:none;transition:color .25s ease}
+.site-header nav a::after,body>nav:not(.site-header) .nav__links>a:not(.btn)::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;border-radius:99px;background:var(--accent);transition:right .25s ease}
+.site-header nav a:hover,.site-header nav a:focus-visible,body>nav:not(.site-header) .nav__links>a:not(.btn):hover,body>nav:not(.site-header) .nav__links>a:not(.btn):focus-visible{color:var(--accent);text-decoration:none;background:none}
+.site-header nav a:hover::after,.site-header nav a:focus-visible::after,body>nav:not(.site-header) .nav__links>a:not(.btn):hover::after,body>nav:not(.site-header) .nav__links>a:not(.btn):focus-visible::after{right:0}
+.header-cta,body>nav:not(.site-header) .nav__links>.btn{padding:11px 18px;font-size:.72rem;letter-spacing:.08em}
+.site-header .menu{box-shadow:0 4px 12px rgba(57,45,40,.06)}
+@media(max-width:850px){
+ .site-header nav a::after,body>nav:not(.site-header) .nav__links>a:not(.btn)::after{display:none}
+ .site-header nav a,body>nav:not(.site-header) .nav__links>a:not(.btn){padding:10px 12px;font-size:.82rem;letter-spacing:.04em}
+ .site-header nav a:hover,body>nav:not(.site-header) .nav__links>a:not(.btn):hover{background:var(--cream)}
+}

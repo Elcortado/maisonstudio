@@ -20,7 +20,7 @@
     "name":"Maison Studio",
     "description":"Estudio de belleza con manicura, pedicura, depilación y tratamientos faciales en Fuensalida, Toledo.",
     "image":"assets/logo.png",
-    "telephone":"+54 362 518-1576",
+    "telephone":"+34 645 973 258",
     "address":{"@type":"PostalAddress","streetAddress":"C/ Azucena 7","addressLocality":"Fuensalida","addressRegion":"Toledo","addressCountry":"ES"},
     "geo":{"@type":"GeoCoordinates","latitude":40.0500237,"longitude":-4.2133435},
     "areaServed":[{"@type":"City","name":"Fuensalida"},{"@type":"AdministrativeArea","name":"Toledo"}],
@@ -121,20 +121,6 @@
           <div id="result" hidden role="status"></div>
         </form>
       </div>
-      <div class="legacy-booking" hidden>
-        <div class="book">
-          <div class="panel">
-            <h3>1. Elige el día</h3>
-            <div class="mh"><button id="prev" aria-label="Mes anterior">‹</button><span id="mes"></span><button id="next" aria-label="Mes siguiente">›</button></div>
-            <div id="grid"></div><p class="hint">Atendemos de lunes a domingo de 09:00 a 21:30.</p>
-          </div>
-          <div>
-            <div class="panel" id="slotBox"><h3>2. Elige el servicio</h3><p class="hint" id="slotHint">Primero selecciona un día en el calendario.</p><div id="fechaTxt" class="hint hide"></div><div id="espBox" class="hide"><p class="lbl">Servicio</p><div class="pros" id="esps"></div></div></div>
-            <div class="panel hide" id="formBox"><form id="form"><input id="nombre" name="nombre"><input id="telefono" name="telefono"><textarea id="comentario" name="comentario"></textarea><p id="resumen"></p><p id="err" class="hide"></p><button id="enviar">Solicitar cita</button></form></div>
-            <div class="panel okbox hide" id="okBox"><a id="waLink"></a><button id="otro">Reservar otra cita</button></div>
-          </div>
-        </div>
-      </div>
     </section>
 
     <section id="faq">
@@ -143,7 +129,7 @@
       <details><summary>¿Cómo sé que mi cita está confirmada?</summary><p>Cuando recibas nuestro mensaje de WhatsApp, estará confirmada. La solicitud inicial queda pendiente.</p></details>
       <details><summary>¿Puedo cambiar o cancelar mi cita?</summary><p>Sí, avísanos con al menos 24 horas de antelación por WhatsApp.</p></details>
       <details><summary>¿Necesito dejar una señal?</summary><p>En algunos servicios pedimos una señal del 30 % para reservar tu cita. Te lo indicaremos al confirmarla.</p></details>
-      <details><summary>¿Qué medios de pago aceptáis?</summary><p>Aceptamos efectivo, transferencia y tarjetas de débito y crédito.</p></details>
+      <details><summary>¿Qué medios de pago aceptáis?</summary><p>Aceptamos efectivo, tarjetas de débito y crédito.</p></details>
     </section>
 
     <section id="contacto" class="split">
@@ -154,7 +140,7 @@
         <p>Lunes a sábado · 9:00–21:30 h</p>
         <div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Calle+Azucena+7+Fuensalida+Toledo" target="_blank" rel="noopener">Cómo llegar ↗</a><a class="btn outline" href="https://www.instagram.com/maisonstudionails/" target="_blank" rel="noopener">Instagram ↗</a></div>
       </div>
-      <div class="panel"><h3>¿Tienes alguna duda?</h3><p>Escríbenos por WhatsApp para consultar tratamientos y disponibilidad.</p><a class="btn" href="https://wa.me/543625181576" target="_blank" rel="noopener">+54 362 518-1576 ↗</a></div>
+      <div class="panel"><h3>¿Tienes alguna duda?</h3><p>Escríbenos por WhatsApp para consultar tratamientos y disponibilidad.</p><a class="btn" href="https://wa.me/34645973258" target="_blank" rel="noopener">+34 645 973 258 ↗</a></div>
       <div class="map"><iframe title="Ubicación de Maison Studio" src="https://maps.google.com/maps?q=Calle+Azucena+7+Fuensalida+Toledo&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Calle+Azucena+7+45510+Fuensalida+Toledo" target="_blank" rel="noopener">Abrir en Google Maps ↗</a><a class="btn outline" href="https://maps.apple.com/?q=Calle+Azucena+7+Fuensalida+Toledo" target="_blank" rel="noopener">Abrir en Mapas ↗</a></div></div>
     </section>
   </main>
@@ -163,13 +149,12 @@
     <div class="foot">
       <div><a class="logo" href="#inicio">maison.<small>BEAUTY STUDIO</small></a><p>Tu momento. Tu belleza. Tu espacio.</p></div>
       <div><strong>Explora</strong><a href="#servicios">Tratamientos</a><a href="#galeria">Galería</a><a href="#resenas">Reseñas</a><a href="#reservas">Solicitar cita</a></div>
-      <div><strong>Información</strong><a href="#contacto">Contacto</a><a href="#" data-legal="privacy">Privacidad de la demo</a><a href="#" data-legal="legal">Información legal pendiente</a></div>
+      <div><strong>Información</strong><a href="#contacto">Contacto</a></div>
     </div>
     <hr style="border:0;border-top:1px solid #79695e;margin:30px 0 15px">
-    <small>© 2026 Maison Studio · Prototipo web</small>
+    <small>© 2026 Maison Studio · Desarrollado por <a class="footer-credit-link" href="https://tecnovachaco.vercel.app/tecnova-web.html" target="_blank" rel="noopener">Tecnova Web</a></small>
   </footer>
 
-  <dialog id="legal"><h3 id="legalTitle"></h3><p id="legalText"></p><button id="closeLegal">Cerrar</button></dialog>
 
   <a class="wa" id="waFlot" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp"><span>WhatsApp</span></a>
   <script src="config.js"></script>
