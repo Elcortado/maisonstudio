@@ -227,13 +227,6 @@ function renderServiceWorks() {
   }
   root.innerHTML = works
     .map((work) => {
-      const itemSlug = String(work.name)
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, "-")
-        .replace(/^-|-$/g, "");
-      const detailPage = service + "-" + itemSlug + ".html";
       return (
         '<article class="service-work-card"><div class="service-work-card__image"><img src="' +
         work.image +
@@ -243,9 +236,7 @@ function renderServiceWorks() {
         work.name +
         "</h3><p>" +
         work.description +
-        '</p><a class="booksy-link" href="https://booksy.com/es-es/180259_maison-studio-nails_salon-de-unas_37969_fuensalida" target="_blank" rel="noopener">Ver precios en Booksy ↗</a><a class="btn" href="' +
-        detailPage +
-        '">Solicitar Cita</a></div></article>'
+        '</p><a class="booksy-link" href="https://booksy.com/es-es/180259_maison-studio-nails_salon-de-unas_37969_fuensalida" target="_blank" rel="noopener">Ver precios en Booksy ↗</a><a class="btn" href="index.html#reservas">Solicitar Cita</a></div></article>'
       );
     })
     .join("");
