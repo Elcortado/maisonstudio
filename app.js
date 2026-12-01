@@ -12,9 +12,9 @@ const demo=firebaseConfig.apiKey.startsWith("TU_");
 let db,F,fbReady=null;
 
 $("#waFlot").href="https://wa.me/"+CONFIG.whatsapp;
-const SERVICE_IMAGES={facial:"assets/limpiezaBasica.jpg",manos:"assets/manicura.jpeg",pies:"assets/pedicuraPie.png",depilacion:"assets/depilacionMenton.jpg"};
+const SERVICE_IMAGES={facial:"assets/limpiezaBasica.jpg",manos:"assets/manicura.jpeg",pies:"assets/pedicuraPie.jpeg",depilacion:"assets/depilacionMenton.jpg"};
 const slugServicio=s=>s.slug||String(s.n).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-");
-const renderServices=()=>$("#cats").innerHTML=SERVICIOS.map((s,i)=>{const description=(s.items||[]).filter(Boolean).join(" "),slug=slugServicio(s),image=s.imagen||SERVICE_IMAGES[slug]||"assets/logo.png";return`<article class="card service-card"><div class="service-card__image"><img src="${image}" alt="${s.n}: servicio de Maison Studio" loading="lazy"></div><span class="service-card__number">${String(i+1).padStart(2,"0")}</span><h3>${s.n}</h3><p class="service-card__description">${description}</p><a class="btn service-card__link" href="${slug}.html">Ver servicio <span aria-hidden="true">↗</span></a></article>`}).join("");
+const renderServices=()=>$("#cats").innerHTML=SERVICIOS.map((s,i)=>{const description=(s.items||[]).filter(Boolean).join(" "),slug=slugServicio(s),image=s.imagen||SERVICE_IMAGES[slug]||"assets/logo.png";return`<article class="service"><div class="tile photo"><img src="${image}" alt="${s.n}: servicio de Maison Studio" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><a hidden href="${slug}.html">Ver fotografía de ${s.n} ↗</a></div><div class="body"><h3>${s.n}</h3><p>${description}</p><a href="${slug}.html">Ver tratamientos y precios ↗</a><a class="btn outline" href="#reservas">Solicitar Cita</a></div></article>`}).join("");
 renderServices();
 
 /* Menú responsive */
@@ -39,15 +39,14 @@ if("IntersectionObserver" in window){
 }else counters.forEach(animateCounter);
 
 /* Carrusel de trabajos: preparado para imágenes verticales en assets/ */
+const BOOKSY_URL="https://booksy.com/es-es/180259_maison-studio-nails_salon-de-unas_37969_fuensalida";
 const TRABAJOS=[
- {src:"assets/trabajo-01.jpg",alt:"Trabajo de manicura clásica"},
- {src:"assets/trabajo-02.jpg",alt:"Trabajo de pedicura"},
- {src:"assets/manicuraGel.jpeg",alt:"Trabajo de uñas con Gel Rubber"},
- {src:"assets/limpiezaProfunda.jpg",alt:"Trabajo de uñas acrílicas"},
- {src:"assets/depilacionPiernaEntera.jpg",alt:"Diseño de uñas nude y elegante"},
- {src:"assets/trabajo-07.jpeg",alt:"Diseño minimalista de Nail Art"},
+ {src:"https://d375139ucebi94.cloudfront.net/region2/es/180259/service_photos/d3cdbf62e2e84cbbbb252d8c3b0b3d4a.jpeg",alt:"Trabajo de Manos publicado en Booksy",category:"Manos"},
+ {src:"https://d375139ucebi94.cloudfront.net/region2/es/180259/service_photos/233dc00dc0854addb08b2c56dff48e26.jpeg",alt:"Trabajo de Pies publicado en Booksy",category:"Pies"},
+ {src:"https://d375139ucebi94.cloudfront.net/region2/es/180259/service_photos/9ab22ca7023e44c790faca8dffcd4377.jpeg",alt:"Trabajo de Manos publicado en Booksy",category:"Manos"},
+ {src:"https://d375139ucebi94.cloudfront.net/region2/es/180259/service_photos/3a75a3431ed344f1ae8c5ba14298c6df.jpeg",alt:"Trabajo de Pies publicado en Booksy",category:"Pies"},
 ];
-const renderWorks=()=>$("#workTrack").innerHTML=TRABAJOS.map(work=>`<figure class="work-card"><div class="work-card__media"><img src="${work.src}" alt="${work.alt}" loading="lazy" onerror="this.remove();this.parentElement.classList.add('is-missing')"><span class="work-card__placeholder">Carga una imagen vertical</span></div></figure>`).join("");
+const renderWorks=()=>{const gallery=$("#gallery"),track=$("#workTrack");if(gallery){gallery.innerHTML=TRABAJOS.map(work=>`<figure><div class="tile photo"><img src="${work.src}" alt="${work.alt}" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><a hidden href="${BOOKSY_URL}" target="_blank" rel="noopener">Ver fotografía en Booksy ↗</a></div><figcaption>${work.category} · <a class="gallery-link" href="${BOOKSY_URL}" target="_blank" rel="noopener">Portafolio Booksy ↗</a></figcaption></figure>`).join("");return}if(track)track.innerHTML=TRABAJOS.map(work=>`<figure class="work-card"><div class="work-card__media"><img src="${work.src}" alt="${work.alt}" loading="lazy" onerror="this.remove();this.parentElement.classList.add('is-missing')"><span class="work-card__placeholder">Carga una imagen vertical</span></div></figure>`).join("")};
 renderWorks();
 const workCarousel=$("#workCarousel"),workTrack=$("#workTrack"),workPrev=$("#workPrev"),workNext=$("#workNext"),workDots=$("#workDots");
 if(workCarousel&&workTrack){
@@ -89,6 +88,19 @@ if(consultaForm){
   e.target.reset();
   window.open(url,"_blank","noopener");
  };
+}
+
+const legalDialog=$("#legal");
+if(legalDialog){
+ const legalTitle=$("#legalTitle"),legalText=$("#legalText"),closeLegal=$("#closeLegal");
+ document.querySelectorAll("[data-legal]").forEach(link=>link.onclick=e=>{
+  e.preventDefault();
+  const privacy=link.dataset.legal==="privacy";
+  legalTitle.textContent=privacy?"Privacidad de la demo":"Información legal pendiente";
+  legalText.textContent=privacy?"Este prototipo no envía ni almacena los datos del formulario en un servidor y no incorpora analítica ni cookies propias. Los enlaces externos tienen sus propias políticas.":"Antes de publicar la web comercial deben añadirse los datos del titular, aviso legal, política de privacidad y condiciones de contratación aplicables, revisados por el negocio.";
+  legalDialog.showModal();
+ });
+ if(closeLegal)closeLegal.onclick=()=>legalDialog.close();
 }
 
 const toM=t=>{const[a,b]=t.split(":");return a*60+ +b};
@@ -168,6 +180,33 @@ $("#form").onsubmit=async e=>{
  selE=null;refresh();
  window.open(url,"_blank");
 };
+const bookingForm=$("#booking"),bookingService=$("#service"),bookingResult=$("#result");
+const renderBookingOptions=()=>{
+ if(!bookingService)return;
+ const current=bookingService.value;
+ bookingService.innerHTML='<option value="">Selecciona un tratamiento</option>'+SERVICIOS.map(s=>`<option value="${s.n}">${s.n}</option>`).join("");
+ if([...bookingService.options].some(option=>option.value===current))bookingService.value=current;
+};
+renderBookingOptions();
+if(bookingForm){
+ const dateInput=$("#date");
+ if(dateInput)dateInput.min=key(today);
+ bookingForm.onsubmit=async e=>{
+  e.preventDefault();
+  const f=Object.fromEntries(new FormData(e.target)),id=`solicitud_${Date.now()}_${Math.random().toString(36).slice(2,8)}`;
+  const rec={nombre:String(f.name||"").trim(),telefono:String(f.phone||"").trim(),servicio:String(f.service||"").trim(),comentario:String(f.notes||"").trim(),fecha:String(f.date||""),hora:String(f.time||""),pro:"Sin asignar",estado:"pendiente"};
+  bookingResult.hidden=false;bookingResult.textContent="Preparando tu solicitud…";
+  try{await guardar(id,rec)}catch(x){bookingResult.textContent="No pudimos guardar la solicitud. Revisa tu conexión e inténtalo de nuevo.";return}
+  const msg=`Solicitud de cita Maison Studio\nTratamiento: ${rec.servicio}\nFecha: ${fmtF(rec.fecha)}\nHora preferida: ${rec.hora}\nNombre: ${rec.nombre}\nTeléfono: ${rec.telefono}\nComentarios: ${rec.comentario||"—"}`;
+  const url=`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
+  bookingResult.replaceChildren();
+  const heading=document.createElement("strong"),copy=document.createElement("p"),link=document.createElement("a");
+  heading.textContent="Solicitud de cita pendiente de confirmación";
+  copy.textContent="Envía tu solicitud por WhatsApp. Te confirmaremos la disponibilidad por ese medio.";
+  link.className="btn";link.href=url;link.target="_blank";link.rel="noopener";link.textContent="Enviar por WhatsApp ↗";
+  bookingResult.append(heading,copy,link);
+ };
+}
 $("#otro").onclick=()=>$("#okBox").classList.add("hide");
 
 async function cargarCatalogoPublico(){
@@ -182,7 +221,7 @@ async function cargarCatalogoPublico(){
    SERVICIOS=catalogoDeServiciosValido(serviciosRemotos)?serviciosRemotos:CONFIG.servicios;
   }
   if(Array.isArray(data.profesionales))PROS=data.profesionales.filter(p=>p&&p.id&&p.n).map(p=>{const clean={id:String(p.id),n:String(p.n)};if(Array.isArray(p.esp)&&p.esp.length)clean.esp=p.esp.filter(Boolean).map(String);return clean});
-  renderServices();refresh();
+  renderServices();renderBookingOptions();refresh();
  }catch(e){/* Se mantiene el catálogo local si Firebase no permite lectura pública. */}
 }
 

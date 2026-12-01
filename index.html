@@ -1,208 +1,178 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" type="image/png" href="assets/logo.png">
-<meta name="theme-color" content="#24272d">
-<meta name="author" content="Maison Studio">
-<meta name="description" content="Maison Studio: manicura y uñas en Fuensalida, depilación y estética en Toledo, pedicura y tratamientos faciales.">
-<meta name="geo.region" content="ES-CM">
-<meta name="geo.placename" content="Fuensalida, Toledo">
-<meta name="geo.position" content="40.0500237;-4.2133435">
-<meta name="ICBM" content="40.0500237, -4.2133435">
-<meta property="og:type" content="business.business">
-<meta property="og:site_name" content="Maison Studio">
-<meta property="og:title" content="Maison Studio | Manicura y estética en Fuensalida">
-<meta property="og:description" content="Manicura, uñas, pedicura, depilación y estética en Fuensalida, Toledo.">
-<meta property="og:image" content="assets/logo.png">
-<title>Maison Studio | Manicura y estética en Fuensalida, Toledo</title>
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"BeautySalon",
-  "name":"Maison Studio",
-  "description":"Estudio de belleza con manicura, uñas, pedicura, depilación y tratamientos faciales en Fuensalida, Toledo.",
-  "image":"assets/logo.png",
-  "telephone":"+54 362 518-1576",
-  "address":{"@type":"PostalAddress","streetAddress":"C/ Azucena 7","addressLocality":"Fuensalida","addressRegion":"Toledo","addressCountry":"ES"},
-  "geo":{"@type":"GeoCoordinates","latitude":40.0500237,"longitude":-4.2133435},
-  "areaServed":[{"@type":"City","name":"Fuensalida"},{"@type":"AdministrativeArea","name":"Toledo"}],
-  "serviceType":["Manicura","Uñas","Pedicura","Depilación","Tratamientos faciales"],
-  "sameAs":["https://booksy.com/es-es/180259_maison-studio-nails_salon-de-unas_37969_fuensalida"],
-  "openingHoursSpecification":[
-    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"21:30"}
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <meta name="theme-color" content="#faf7f2">
+  <meta name="author" content="Maison Studio">
+  <meta name="description" content="Descubre manicura, pedicura, tratamientos faciales y depilación en Maison Studio, Fuensalida. Solicita tu cita.">
+  <meta property="og:type" content="business.business">
+  <meta property="og:site_name" content="Maison Studio">
+  <meta property="og:title" content="Maison Studio | Estética en Fuensalida, Toledo">
+  <meta property="og:description" content="Manicura, pedicura, tratamientos faciales y depilación en Maison Studio.">
+  <meta property="og:image" content="assets/logo.png">
+  <title>Maison Studio | Estética en Fuensalida, Toledo</title>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BeautySalon",
+    "name":"Maison Studio",
+    "description":"Estudio de belleza con manicura, pedicura, depilación y tratamientos faciales en Fuensalida, Toledo.",
+    "image":"assets/logo.png",
+    "telephone":"+54 362 518-1576",
+    "address":{"@type":"PostalAddress","streetAddress":"C/ Azucena 7","addressLocality":"Fuensalida","addressRegion":"Toledo","addressCountry":"ES"},
+    "geo":{"@type":"GeoCoordinates","latitude":40.0500237,"longitude":-4.2133435},
+    "areaServed":[{"@type":"City","name":"Fuensalida"},{"@type":"AdministrativeArea","name":"Toledo"}],
+    "serviceType":["Manicura","Pedicura","Depilación","Tratamientos faciales"],
+    "sameAs":["https://booksy.com/es-es/180259_maison-studio-nails_salon-de-unas_37969_fuensalida"]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <header class="site-header">
+    <a class="logo" href="#inicio" aria-label="Maison Studio, inicio">maison.<small>BEAUTY STUDIO</small></a>
+    <button class="menu outline nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav">Menú</button>
+    <nav id="mainNav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Tratamientos</a>
+      <a href="#galeria">Galería</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn header-cta" href="#reservas">Reservar cita ↗</a>
+  </header>
 
-<nav>
- <div class="wrap nav__wrap">
-  <a class="brand" href="#inicio" aria-label="Maison Studio, volver al inicio"><img src="assets/logo.png" alt="Maison Studio"></a>
-  <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú">
-   <span></span><span></span><span></span>
-  </button>
-  <div class="nav__links" id="mainNav">
-   <a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#nosotros">Nosotros</a><a href="#consulta">Consulta</a><a href="#contacto">Contacto</a><a class="btn w" href="#reservas">Reservar cita</a>
-  </div>
- </div>
-</nav>
+  <main id="inicio">
+    <div class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">Beauty studio · Fuensalida, Toledo</div>
+        <h1>La belleza<br>de ser <em>tú.</em></h1>
+        <p>Un espacio para cuidarte, desconectar y realzar tu esencia. Descubre nuestros tratamientos de manos, pies, facial y depilación.</p>
+        <div class="actions">
+          <a class="btn" href="#reservas">Reservar mi cita ↗</a>
+          <a class="btn outline" href="#servicios">Ver tratamientos</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Manicura Maison Studio">
+        <img src="https://d375139ucebi94.cloudfront.net/region2/es/180259/service_photos/d3cdbf62e2e84cbbbb252d8c3b0b3d4a.jpeg" alt="Manicura del portafolio de Maison Studio" onerror="this.hidden=true">
+        <span>maison.</span>
+      </div>
+    </div>
 
-<header class="hero" id="inicio">
- <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="assets/logo.png" aria-hidden="true">
-  <source src="assets/maison_studio_hero.mp4" type="video/mp4">
- </video>
- <div class="wrap hero__wrap">
- <div class="hero__copy">
- <p class="eyebrow">Maison Studio</p>
-  <h1>Donde la belleza está en cada detalle</h1>
-  <p>Un lugar pensado para ti, donde cuidamos tu belleza y bienestar con dedicación, cariño y atención personalizada.</p>
-  <a class="btn w" href="#reservas">Reservar cita</a>
- </div>
- </div>
-</header>
+    <div class="strip">
+      <span>Atención personalizada</span>
+      <span>Cuatro áreas de belleza</span>
+      <span>En el corazón de Fuensalida</span>
+    </div>
 
-<section id="servicios"><div class="wrap">
- <h2>Nuestros servicios</h2>
- <p class="sub">Descubre todo lo que tenemos para ti y disfruta de tratamientos pensados para cuidar tu belleza, realzar tu imagen y regalarte ese momento de bienestar que mereces.</p>
- <div class="grid" id="cats"></div>
-</div></section>
+    <section id="servicios">
+      <div class="eyebrow">01 / La carta de belleza</div>
+      <h2>Tu ritual, a tu medida.</h2>
+      <p class="intro">Encuentra el tratamiento que mejor se adapta a ti. Consulta todos los tratamientos y sus precios en nuestra ficha de Booksy.</p>
+      <div class="grid" id="cats"></div>
+    </section>
 
- <section id="trabajos" class="work-gallery"><div class="wrap">
-  <p class="eyebrow">Inspiración Maison</p>
-  <h2>Trabajos realizados</h2>
-  <p class="sub">Desliza para descubrir algunos de nuestros diseños.</p>
-  <div class="work-carousel" id="workCarousel">
-   <div class="work-viewport">
-    <div class="work-track" id="workTrack"></div>
-   </div>
-   <div class="work-controls" aria-label="Controles de trabajos realizados">
-    <button class="carousel-btn" id="workPrev" type="button" aria-label="Trabajo anterior">‹</button>
-    <div class="carousel-dots" id="workDots" role="tablist" aria-label="Seleccionar trabajo"></div>
-    <button class="carousel-btn" id="workNext" type="button" aria-label="Trabajo siguiente">›</button>
-   </div>
-  </div>
- </div></section>
+    <section id="galeria">
+      <div class="eyebrow">02 / Inspiración Maison</div>
+      <h2>Los detalles importan.</h2>
+      <p class="intro">Descubre una selección de trabajos de nuestro portafolio en Booksy.</p>
+      <div class="gallery" id="gallery"></div>
+    </section>
 
-<section id="nosotros"><div class="wrap two">
- <div>
-  <h2>Sobre Maison Studio</h2>
-  <p class="sub">Somos un estudio de belleza en Fuensalida, Toledo, donde cada servicio se diseña a tu medida. Ofrecemos manicura, uñas, depilación, pedicura y tratamientos faciales en un espacio tranquilo y cuidado.</p>
- </div>
-  <div class="eq"><div><b><span class="counter" data-target="8" data-prefix="+" data-suffix=" años">+8 años</span></b>de experiencia</div><div><b><span class="counter" data-target="4">4</span></b>servicios especializados</div><div><b><span class="counter" data-target="2000" data-prefix="+">+2.000</span></b>clientas felices</div></div>
-</div></section>
+    <section id="resenas">
+      <div class="eyebrow">Opiniones verificadas · Booksy</div>
+      <h2>Lo que dicen de nosotras.</h2>
+      <p><strong>4,8 / 5</strong> · 61 reseñas en la ficha consultada de Booksy</p>
+      <div class="grid review-grid">
+        <article class="panel"><p>“Muy buen trabajo y compañía siempre y buen precio”</p><strong>Mahita</strong><p class="notice">Cliente verificado · Manicura con refuerzo</p></article>
+        <article class="panel"><p>“Salgo siempre encantada con las uñas, me encantan”</p><strong>Montse</strong><p class="notice">Cliente verificado · Manicura gel rubber</p></article>
+        <article class="panel"><p>“mi sitio de confianza ❤️”</p><strong>Noa</strong><p class="notice">Cliente verificado · Manicura gel rubber</p></article>
+      </div>
+      <p style="margin-top:24px"><a class="btn outline" href="https://booksy.com/es-es/180259_maison-studio-nails_salon-de-unas_37969_fuensalida" target="_blank" rel="noopener">Leer todas las reseñas en Booksy ↗</a></p>
+    </section>
 
-<section id="reservas"><div class="wrap">
- <h2>Reserva tu cita</h2>
- <p class="sub">Elige el día y el servicio. El horario queda pendiente de coordinación hasta que te escribamos por WhatsApp.</p>
- <div class="book">
-  <div class="panel">
-   <h3>1. Elige el día</h3>
-   <div class="mh"><button id="prev" aria-label="Mes anterior">‹</button><span id="mes"></span><button id="next" aria-label="Mes siguiente">›</button></div>
-   <div id="grid"></div>
-   <p class="hint">Atendemos de lunes a domingo de 09:00 a 21:30.</p>
-  </div>
-  <div>
-   <div class="panel" id="slotBox">
-     <h3>2. Elige el servicio</h3>
-    <p class="hint" id="slotHint" style="margin:0">Primero selecciona un día en el calendario.</p>
-    <div id="fechaTxt" class="hint hide" style="margin:0 0 10px;text-transform:capitalize"></div>
-    <div id="espBox" class="hide"><p class="lbl">Servicio</p><div class="pros" id="esps"></div></div>
-   </div>
-   <div class="panel hide" id="formBox" style="margin-top:20px">
-    <h3>3. Tus datos</h3>
-    <form id="form">
-     <label for="nombre">Nombre y apellido</label><input id="nombre" name="nombre" required maxlength="80" autocomplete="name">
-     <label for="telefono">Teléfono / WhatsApp</label><input id="telefono" name="telefono" required maxlength="30" type="tel" autocomplete="tel">
-    <label for="comentario">Comentarios (opcional)</label><textarea id="comentario" name="comentario" rows="2" maxlength="300"></textarea>
-     <p class="hint" id="resumen"></p>
-     <p class="err hide" id="err"></p>
-     <button class="btn" id="enviar" style="margin-top:14px;width:100%">Solicitar cita</button>
-    </form>
-   </div>
-   <div class="panel okbox hide" id="okBox">
-    <span class="tag">Pendiente de confirmación</span>
-    <h3 style="margin-top:12px">¡Cita reservada!</h3>
-    <p>Último paso: envía tus datos por WhatsApp para que podamos confirmarla.</p>
-    <a class="btn" id="waLink" target="_blank" rel="noopener" style="background:var(--ok)">Enviar por WhatsApp</a>
-    <p><button class="hint" id="otro" style="background:none;border:0;text-decoration:underline;cursor:pointer;color:var(--m)">Reservar otra cita</button></p>
-   </div>
-  </div>
- </div>
-</div></section>
+    <section id="reservas" class="booking">
+      <div class="booking-inner">
+        <div>
+          <div class="eyebrow">04 / Un momento para ti</div>
+          <h2>Reserva tu cita.</h2>
+          <p>Selecciona tu tratamiento y tus preferencias. La cita solo se confirma cuando el centro te comunica la disponibilidad.</p>
+          <p class="notice">En algunos tratamientos puede solicitarse una señal del 30 %. Consulta las condiciones antes de realizar cualquier pago.</p>
+          <p><strong>Horario publicado:</strong><br>Lunes a sábado, de 9:00 a 21:30 h.</p>
+        </div>
+        <form id="booking">
+          <h3>Solicitud de cita</h3>
+          <label for="service">1. Tratamiento</label>
+          <select id="service" name="service" required><option value="">Selecciona un tratamiento</option></select>
+          <div class="fields">
+            <div><label for="date">2. Fecha preferida</label><input id="date" name="date" type="date" required></div>
+            <div><label for="time">Hora preferida</label><input id="time" name="time" type="time" min="09:00" max="21:30" required></div>
+          </div>
+          <label for="name">3. Nombre y apellidos</label><input id="name" name="name" autocomplete="name" required placeholder="Tu nombre">
+          <label for="phone">Número de teléfono</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="Tu teléfono">
+          <label for="notes">Comentarios (opcional)</label><textarea id="notes" name="notes" placeholder="Cuéntanos qué necesitas"></textarea>
+          <p class="notice">Al preparar la solicitud podrás enviarla por WhatsApp. La cita no queda confirmada hasta recibir nuestra respuesta.</p>
+          <button type="submit">Solicitar cita ↗</button>
+          <div id="result" hidden role="status"></div>
+        </form>
+      </div>
+      <div class="legacy-booking" hidden>
+        <div class="book">
+          <div class="panel">
+            <h3>1. Elige el día</h3>
+            <div class="mh"><button id="prev" aria-label="Mes anterior">‹</button><span id="mes"></span><button id="next" aria-label="Mes siguiente">›</button></div>
+            <div id="grid"></div><p class="hint">Atendemos de lunes a domingo de 09:00 a 21:30.</p>
+          </div>
+          <div>
+            <div class="panel" id="slotBox"><h3>2. Elige el servicio</h3><p class="hint" id="slotHint">Primero selecciona un día en el calendario.</p><div id="fechaTxt" class="hint hide"></div><div id="espBox" class="hide"><p class="lbl">Servicio</p><div class="pros" id="esps"></div></div></div>
+            <div class="panel hide" id="formBox"><form id="form"><input id="nombre" name="nombre"><input id="telefono" name="telefono"><textarea id="comentario" name="comentario"></textarea><p id="resumen"></p><p id="err" class="hide"></p><button id="enviar">Solicitar cita</button></form></div>
+            <div class="panel okbox hide" id="okBox"><a id="waLink"></a><button id="otro">Reservar otra cita</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section id="consulta" class="contact-section"><div class="wrap">
- <div class="contact-heading">
-  <p class="eyebrow">Estamos para ayudarte</p>
-  <h2>¿Tienes una consulta?</h2>
-  <p class="sub">Escríbenos qué necesitas y te respondemos por WhatsApp con una recomendación personalizada.</p>
- </div>
- <div class="contact-layout">
-  <div class="contact-card">
-   <h3>Envía tu consulta personalizada</h3>
-   <form id="consultaForm" class="consultation-form">
-    <label for="consultaNombre">Nombre y apellido</label><input id="consultaNombre" name="nombre" required maxlength="80" autocomplete="name">
-    <label for="consultaContacto">Teléfono / WhatsApp</label><input id="consultaContacto" name="telefono" required maxlength="30" type="tel" autocomplete="tel">
-    <label for="consultaMensaje">¿En qué podemos ayudarte?</label><textarea id="consultaMensaje" name="mensaje" required rows="5" maxlength="500" placeholder="Cuéntanos qué servicio te interesa o qué necesitas saber..."></textarea>
-    <button class="btn" type="submit">Enviar consulta</button>
-    <p class="hint hide" id="consultaStatus" role="status"></p>
-   </form>
-  </div>
-  <div class="contact-card map-card">
-   <div class="map-card__heading"><div><p class="eyebrow">Encuéntranos</p><h3>Visita nuestro espacio</h3></div><span class="map-pin" aria-hidden="true">⌖</span></div>
-    <div class="map-frame"><iframe title="Ubicación de Maison Studio en Fuensalida, Toledo, España" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d190.88361782200798!2d-4.213343503217931!3d40.050023745155634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd41dbf6f104b9ef%3A0x61f136b800caf79d!2sMaison%20Studio%20Nails!5e0!3m2!1ses-419!2sar!4v1795712401687!5m2!1ses-419!2sar"></iframe></div>
-   <div class="map-card__footer"><p>C/ Azucena 7, Fuensalida, Toledo</p><a href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d190.88361782200798!2d-4.213343503217931!3d40.050023745155634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd41dbf6f104b9ef%3A0x61f136b800caf79d!2sMaison%20Studio%20Nails!5e0!3m2!1ses-419!2sar!4v1795712401687!5m2!1ses-419!2sar" target="_blank" rel="noopener">Abrir en Google Maps ↗</a></div>
-  </div>
- </div>
-</div></section>
+    <section id="faq">
+      <div class="eyebrow">05 / Antes de tu visita</div>
+      <h2>Preguntas frecuentes.</h2>
+      <details><summary>¿Cómo sé que mi cita está confirmada?</summary><p>Cuando recibas nuestro mensaje de WhatsApp, estará confirmada. La solicitud inicial queda pendiente.</p></details>
+      <details><summary>¿Puedo cambiar o cancelar mi cita?</summary><p>Sí, avísanos con al menos 24 horas de antelación por WhatsApp.</p></details>
+      <details><summary>¿Necesito dejar una señal?</summary><p>En algunos servicios pedimos una señal del 30 % para reservar tu cita. Te lo indicaremos al confirmarla.</p></details>
+      <details><summary>¿Qué medios de pago aceptáis?</summary><p>Aceptamos efectivo, transferencia y tarjetas de débito y crédito.</p></details>
+    </section>
 
-<section style="background:var(--l)"><div class="wrap">
- <h2>Lo que dicen de nosotras</h2>
- <div class="grid" style="margin-top:24px">
-  <blockquote>“Mi piel quedó luminosa y súper suave después del facial.”<cite>Carolina R.</cite></blockquote>
- </div>
-</div></section>
+    <section id="contacto" class="split">
+      <div>
+        <div class="eyebrow">06 / Visítanos</div>
+        <h2>Nos vemos en Maison.</h2>
+        <p>C/ Azucena, 7<br>Fuensalida, Toledo, España</p>
+        <p>Lunes a sábado · 9:00–21:30 h</p>
+        <div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Calle+Azucena+7+Fuensalida+Toledo" target="_blank" rel="noopener">Cómo llegar ↗</a><a class="btn outline" href="https://www.instagram.com/maisonstudionails/" target="_blank" rel="noopener">Instagram ↗</a></div>
+      </div>
+      <div class="panel"><h3>¿Tienes alguna duda?</h3><p>Escríbenos por WhatsApp para consultar tratamientos y disponibilidad.</p><a class="btn" href="https://wa.me/543625181576" target="_blank" rel="noopener">+54 362 518-1576 ↗</a></div>
+      <div class="map"><iframe title="Ubicación de Maison Studio" src="https://maps.google.com/maps?q=Calle+Azucena+7+Fuensalida+Toledo&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Calle+Azucena+7+45510+Fuensalida+Toledo" target="_blank" rel="noopener">Abrir en Google Maps ↗</a><a class="btn outline" href="https://maps.apple.com/?q=Calle+Azucena+7+Fuensalida+Toledo" target="_blank" rel="noopener">Abrir en Mapas ↗</a></div></div>
+    </section>
+  </main>
 
-<section><div class="wrap" style="max-width:760px">
- <h2>Preguntas frecuentes</h2>
- <details><summary>¿Cómo sé que mi cita está confirmada?</summary><p>Al reservar, la cita queda pendiente. Cuando recibas nuestro mensaje de WhatsApp, estará confirmada.</p></details>
- <details><summary>¿Puedo cancelar o cambiar la hora de mi cita?</summary><p>Sí, avísanos con al menos 24 horas de antelación por WhatsApp.</p></details>
- <details><summary>¿Necesito dejar una señal?</summary><p>En algunos servicios pedimos una señal del 30 % para reservar tu cita. Te lo indicaremos al confirmarla por WhatsApp.</p></details>
- <details><summary>¿Qué medios de pago aceptáis?</summary><p>Aceptamos efectivo, transferencia y tarjetas de débito y crédito.</p></details>
-</div></section>
+  <footer>
+    <div class="foot">
+      <div><a class="logo" href="#inicio">maison.<small>BEAUTY STUDIO</small></a><p>Tu momento. Tu belleza. Tu espacio.</p></div>
+      <div><strong>Explora</strong><a href="#servicios">Tratamientos</a><a href="#galeria">Galería</a><a href="#resenas">Reseñas</a><a href="#reservas">Solicitar cita</a></div>
+      <div><strong>Información</strong><a href="#contacto">Contacto</a><a href="#" data-legal="privacy">Privacidad de la demo</a><a href="#" data-legal="legal">Información legal pendiente</a></div>
+    </div>
+    <hr style="border:0;border-top:1px solid #79695e;margin:30px 0 15px">
+    <small>© 2026 Maison Studio · Prototipo web</small>
+  </footer>
 
-<footer id="contacto"><div class="wrap">
- <div class="fg">
-  <div class="footer-brand"><img src="assets/logo.png" alt="Maison Studio"><div><h3>Maison Studio</h3><p>Tu espacio de belleza y bienestar.</p></div></div>
-  <div><h3>Dónde estamos</h3><p>C/ Azucena 7, Fuensalida (Toledo) <br>WhatsApp +54 362 518-1576</p></div>
-  <div><h3>Horarios</h3><p>Lunes a domingo de 09:00 a 21:30.<br>Instagram: @maisonstudionails</p></div>
-  <div class="footer-social"><h3>Síguenos</h3><div class="social-links">
-   <a class="social-link social-link--facebook" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-3.3 0-5 1.7-5 5v3H6v4h3v8h4v-8h3.3l.7-4H13V9c0-.6.4-1 1-1Z"></path></svg><span class="sr-only">Facebook</span>
-   </a>
-   <a class="social-link social-link--instagram" href="https://www.instagram.com/maisonstudionails/" target="_blank" rel="noopener" aria-label="Instagram">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle class="social-dot" cx="17.5" cy="6.5" r="1"></circle></svg><span class="sr-only">Instagram</span>
-   </a>
-   <a class="social-link social-link--youtube" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="youtube-shape" d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9C1.9 8.9 1.9 12 1.9 12s0 3.1.5 4.8a2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.5-1.7.5-4.8.5-4.8s0-3.1-.5-4.8Z"></path><path class="youtube-play" d="m10 8.7 5.2 3.3-5.2 3.3V8.7Z"></path></svg><span class="sr-only">YouTube</span>
-   </a>
-  </div></div>
- </div>
- <div class="footer-bottom"><p class="site-credit">Desarrollado por <strong>Tecnova Web</strong></p></div>
-</div></footer>
+  <dialog id="legal"><h3 id="legalTitle"></h3><p id="legalText"></p><button id="closeLegal">Cerrar</button></dialog>
 
-<a class="wa" id="waFlot" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
- <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.1a9.9 9.9 0 0 0-8.52 15L2.2 21.8l4.84-1.27A9.9 9.9 0 1 0 12 2.1Z"></path><path class="wa__phone" d="M8.35 7.4c.2-.22.42-.24.68-.16l1.12.53c.23.1.35.28.42.52l.32 1.1c.06.22 0 .4-.15.56l-.52.57c-.11.12-.13.24-.05.39.3.58.72 1.1 1.22 1.53.54.47 1.16.84 1.83 1.08.16.06.28.03.38-.1l.48-.62c.14-.18.32-.24.54-.17l1.16.37c.25.08.39.24.4.49l.04 1.03c.01.26-.09.47-.31.61-.45.29-.94.43-1.47.4-1.08-.06-2.34-.62-3.76-1.68-1.44-1.08-2.49-2.27-3.14-3.57-.58-1.16-.77-2.12-.56-2.88.11-.4.3-.74.57-1Z"></path></svg>
- <span>WhatsApp</span>
-</a>
-
-<script src="config.js"></script>
-<script src="app.js"></script>
+  <a class="wa" id="waFlot" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp"><span>WhatsApp</span></a>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
