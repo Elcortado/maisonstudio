@@ -444,7 +444,7 @@ body>nav:not(.site-header) .nav-toggle{display:none}
   body>nav:not(.site-header) .nav__links.is-open{transform:translateY(0);opacity:1;pointer-events:auto}
   body>nav:not(.site-header) .nav__links>a:not(.btn){padding:10px 12px}
 }
-@media(max-width:700px){.grid,.review-grid,.service-work-grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.gallery .tile{height:210px}.book,.fields{grid-template-columns:1fr}.panel{padding:24px}.foot{grid-template-columns:1fr}.strip{font-size:.65rem}}
+@media(max-width:700px){.grid,.review-grid,.service-work-grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.gallery .tile{height:210px}.service .tile{height:clamp(290px,80vw,340px)}.book,.fields{grid-template-columns:1fr}.panel{padding:24px}.foot{grid-template-columns:1fr}.strip{font-size:.65rem}}
 @media(max-width:500px){h1{font-size:3.8rem}.gallery{grid-template-columns:1fr 1fr}.wa{right:12px;bottom:12px;padding:11px 15px}.site-header .logo{font-size:1.9rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.service-work-card{transition:none}.wa::before{animation:none;display:none}}
 
